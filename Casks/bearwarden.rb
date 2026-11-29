@@ -1,9 +1,9 @@
 cask "bearwarden" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.27"
-  sha256 arm:   "a8f3959f0fa87dd2477083ebc919200bb24dce1aa2cc429dc52bdd3cf510e3e7",
-         intel: "550c649b6d10427ce9a39c16e1fa8e33cf046dff1875195293f7e9be1c8086c0"
+  version "0.1.28"
+  sha256 arm:   "cb7e4d02ffad883e03107003285ec27546b38afa041b56f30c6510404a9b87cd",
+         intel: "b34414de03492c7991578d51e86a7d0f2d63dcde66e89b810825e78a920590d1"
 
   url "https://github.com/gnehs/BearWarden/releases/download/#{version}/bearwarden-#{version}-#{arch}.dmg"
   name "BearWarden"
