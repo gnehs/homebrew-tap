@@ -14,7 +14,7 @@ cask "qwenasr-studio" do
 
   depends_on arch: :arm64
   depends_on formula: "ffmpeg"
-  depends_on macos: :sonoma
+  depends_on macos: :tahoe
 
   app "QwenASR Studio.app"
 
