@@ -1,6 +1,6 @@
 cask "qwenasr-studio" do
-  version "0.1.15"
-  sha256 "3f57c58662cdcb6aa01b35fd0d3dc6001fcda636947e6b0c06d48b7ad1b8a66d"
+  version "0.1.16"
+  sha256 "7b51eacbf2c12c997cb8749ae4700b13e6b07d314a905701f891c4a74fd9e6a2"
 
   url "https://github.com/gnehs/QwenASR-tauri/releases/download/#{version}/QwenASR.Studio_#{version}_aarch64.dmg"
   name "QwenASR Studio"
