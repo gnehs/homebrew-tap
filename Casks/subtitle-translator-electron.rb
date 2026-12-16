@@ -1,6 +1,6 @@
 cask "subtitle-translator-electron" do
-  version "2.1.0"
-  sha256 "c477792f8440c1afb5f3b2368bb0d474d95ba3a8a4554528a0cea2f0b1dcca61"
+  version "2.2.0"
+  sha256 "ba3290ac5b51db846f3fee8beed2d2f680045c09c8cd4cf18b1c4293f8985479"
 
   url "https://github.com/gnehs/subtitle-translator-electron/releases/download/#{version}/subtitle-translator_#{version}.dmg"
   name "Subtitle Translator"
