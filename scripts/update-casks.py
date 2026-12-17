@@ -79,6 +79,12 @@ APPS = [
         },
         "cask_arches": {"arm": "arm64", "intel": "x64"},
     },
+    {
+        "token": "unsquish",
+        "repository": "gnehs/Unsquish",
+        "asset_strategy": "versioned",
+        "asset_template": "Unsquish_{version}.dmg",
+    },
 ]
 
 
