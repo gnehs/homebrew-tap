@@ -50,7 +50,7 @@ SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 APPS = [
     {
         "token": "subtitle-translator-electron",
-        "repository": "gnehs/subtitle-translator-electron",
+        "repository": "gnehs/subtitle-translator",
         "asset_strategy": "versioned",
         "asset_template": "subtitle-translator_{version}.dmg",
     },
