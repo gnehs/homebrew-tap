@@ -1,6 +1,6 @@
 cask "unsquish" do
-  version "0.4.0"
-  sha256 "e7a5fc360d467f98885fea22872c864ae5ebbc5042810ec1febd1e31ad0a30a4"
+  version "0.5.0"
+  sha256 "9cd40311621ed807dddb7cd853b466d8663f330be34a6648458919fe176d9378"
 
   url "https://github.com/gnehs/Unsquish/releases/download/#{version}/Unsquish_#{version}.dmg"
   name "Unsquish"
